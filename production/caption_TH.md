@@ -26,8 +26,22 @@
 10. Solinco Tour Bite × ReString Sync
    https://s.shopee.co.th/4qI6DvQdUX
 
-**หมายเหตุ:** ตรวจสี ขนาด ความยาว และสต็อกที่ร้านก่อนสั่ง; Main/Cross ในคลิปเป็นข้อเสนอ. บางลิงก์อาจเป็นลิงก์แนะนำสินค้า (affiliate); หากเป็นลิงก์ affiliate ของเพจ ให้เปิดเผยว่าเพจอาจได้รับค่าคอมมิชชันจากการสั่งซื้อผ่านลิงก์. Blade และ Defyer เป็นตัวอย่างแยก ไม่ผูกลิงก์ซื้อโดยเดา.
+**หมายเหตุ:** ตรวจสี ขนาด ความยาว และสต็อกที่ร้านก่อนสั่ง; เส้นตั้ง (Main) / เส้นนอน (Cross) ในคลิปเป็นข้อเสนอ. บางลิงก์อาจเป็นลิงก์แนะนำสินค้า (affiliate); หากเป็นลิงก์ affiliate ของเพจ ให้เปิดเผยว่าเพจอาจได้รับค่าคอมมิชชันจากการสั่งซื้อผ่านลิงก์. Blade และ Defyer เป็นตัวอย่างแยก ไม่ผูกลิงก์ซื้อโดยเดา.
 
 เพื่อน ๆ ใช้ไม้รุ่นไหน และขึ้นเอ็นคู่สีอะไรอยู่ มาแชร์กันค่ะ 💚
 
 #LifeAt15Love #TennisThailand #HybridString #TennisStrings #เทนนิส #เอ็นเทนนิส
+
+## แหล่งอ้างอิงความตึง (References)
+ตัวอย่างความตึงในคลิปเป็นค่าเริ่มต้นที่ทีมจัดทำประเมิน ไม่ใช่ผลทดสอบรายคู่หรือคำแนะนำเฉพาะบุคคล. แหล่งข้อมูลหลัก:
+- Wilson – How to Choose a Tennis Racquet: https://www.wilson.com/en-gb/blogs/blog/how-to-choose-a-tennis-racket
+- Tennis Warehouse – How to Choose String Tension: https://www.tennis-warehouse.com/learning_center/gear_guides/tennis_string/what_tension_do_I_string_my_tennis_racquet_at.html
+- ReString – Sync: https://shoprestring.com/products/sync-single-set
+- Wilson Blade 98 V10 16×19 stringing instructions: https://storage.googleapis.com/wilson-public/stringing/20260306_Blade_v10_98_16x19_StringingInstructions.pdf
+- Wilson Defyer 98 Pro V1 stringing instructions: https://storage.googleapis.com/wilson-public/stringing/Wilson_Defyer_v1_98Pro_StringingInstructions.pdf
+- HEAD Speed MP 2026 – Tennis Warehouse: https://www.tennis-warehouse.com/descpage-HSPMP6.html
+- HEAD Extreme MP 2026 – Tennis Warehouse: https://www.tennis-warehouse.com/descpageRCHEAD-HREM26.html
+- Babolat Pure Aero Gen9: https://www.babolat.com/us/pure-aero-gen9-unstrung/101569.html
+- Babolat Pure Aero 98 Gen9: https://www.babolat.com/us/pure-aero-98-gen9-unstrung/101567.html
+- Yonex VCORE 98 Gen8: https://www.yonex.com/tennis/08vc98
+- Yonex EZONE 100: https://www.yonex.com/products/ezone-100
