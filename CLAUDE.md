@@ -11,11 +11,12 @@ Create a Thai educational tennis video using this GitHub repository as the compl
 5. `data/racquet_matching.csv`
 6. `assets/visual_index.md` and `assets/image_sources.csv`
 7. `production/caption_TH.md`
+8. `data/tension_guide.md` — required starting tension examples and model-specific reference ranges
 
 ## Sequence
 - 0:00 Hook; 0:20 Main/Cross and material; 1:05 tension/gauge and color.
-- 1:25–4:45: C01–C10 in the supplied order, 10 distinct real Shopee combinations. Main/Cross order is an editorial suggestion. Visually show both packages and concise benefit/caution.
-- 4:45–7:09: R01–R08, Wilson Blade and Defyer, HEAD Speed and Extreme, Babolat Pure Aero 100 and 98, Yonex VCORE and EZONE. Match palette and game separately. Blade must be Wilson NXT Black × Luxilon ALU Power Lime. Defyer must be Babolat RPM Rough Fluorescent Red × HEAD Hawk Touch Red (not a confirmed Shopee bundle). EZONE Espresso Brown is a 2026 colorway of the 2025 Gen 8, not a new frame generation.
+- 1:25–4:45: C01–C10 in the supplied order, 10 distinct real Shopee combinations. Main/Cross order is an editorial suggestion. Visually show both packages, concise benefit/caution, and starting MAIN / CROSS lbs from CSV. Keep label ‘ตัวอย่างเริ่มต้น’ visible.
+- 4:45–7:09: R01–R08, Wilson Blade and Defyer, HEAD Speed and Extreme, Babolat Pure Aero 100 and 98, Yonex VCORE and EZONE. Match palette and game separately. Include the example tensions from the racquet CSV and show manufacturer/retailer frame ranges only if clearly labeled. Blade must be Wilson NXT Black × Luxilon ALU Power Lime. Defyer must be Babolat RPM Rough Fluorescent Red × HEAD Hawk Touch Red (not a confirmed Shopee bundle). EZONE Espresso Brown is a 2026 colorway of the 2025 Gen 8, not a new frame generation.
 - 7:09–7:35 CTA and reminder: test one change at a time; save links and invite comments.
 
 ## Asset use
@@ -28,4 +29,4 @@ There are 27 photo files at `assets/strings/` and `assets/racquets/`, plus a sou
 4. QA: names, product colorways, real images, 10/8 counts, links, readable captions, no prices, no Völkl, adult recreational tennis audience, 7–8 minute duration. Do not substitute generic placeholder imagery if supplied file exists.
 
 ## Evidence and caveats
-See `data/product_references.md`. The retail pairs were selected from supplied short URLs by product matching; current inventory, gauge and color availability were not verified. All racquet-match suggestions are educational editorial hypotheses. Avoid exact universal tension prescriptions or claims of injury prevention. Use brand references for material/shape and do not conflate package color with string color.
+See `data/product_references.md`. The retail pairs were selected from supplied short URLs by product matching; current inventory, gauge and color availability were not verified. All racquet-match suggestions are educational editorial hypotheses. Present each numeric tension as an illustrative starting setup only; use the exact values and sources in tension_guide.md. Avoid universal prescriptions or claims of injury prevention. Use brand references for material/shape and do not conflate package color with string color.

@@ -6,6 +6,8 @@
 
 ### C01 | Solinco Mach-10 × Solinco Hyper-G Round
 
+**ตัวอย่างเริ่มต้น: Main 48 / Cross 48 lbs** (ปรับตามกรอบไม้)
+
 <img src="../assets/strings/mach10.jpg" alt="Solinco Mach-10" width="180"> <img src="../assets/strings/hyper_g_round.jpg" alt="Solinco Hyper-G Round" width="180">
 
 Main: Solinco Mach-10 · Cross: Solinco Hyper-G Round (ข้อเสนอ)  
@@ -14,6 +16,8 @@ Main: Solinco Mach-10 · Cross: Solinco Hyper-G Round (ข้อเสนอ)
 
 
 ### C02 | Tecnifibre X-One Biphase × Luxilon ALU Power Black
+
+**ตัวอย่างเริ่มต้น: Main 52 / Cross 50 lbs** (ปรับตามกรอบไม้)
 
 <img src="../assets/strings/x_one_biphase.jpg" alt="Tecnifibre X-One Biphase" width="180"> <img src="../assets/strings/alu_power_black.jpg" alt="Luxilon ALU Power Black" width="180">
 
@@ -24,6 +28,8 @@ Main: Tecnifibre X-One Biphase · Cross: Luxilon ALU Power Black (ข้อเ�
 
 ### C03 | MSV Focus Hex Red × MSV Bussard
 
+**ตัวอย่างเริ่มต้น: Main 48 / Cross 48 lbs** (ปรับตามกรอบไม้)
+
 <img src="../assets/strings/focus_hex_red.jpg" alt="MSV Focus Hex Red" width="180"> <img src="../assets/strings/bussard.jpg" alt="MSV Bussard" width="180">
 
 Main: MSV Focus Hex Red · Cross: MSV Bussard (ข้อเสนอ)  
@@ -32,6 +38,8 @@ Main: MSV Focus Hex Red · Cross: MSV Bussard (ข้อเสนอ)
 
 
 ### C04 | Tecnifibre Triax × ReString Sync
+
+**ตัวอย่างเริ่มต้น: Main 50 / Cross 48 lbs** (ปรับตามกรอบไม้)
 
 <img src="../assets/strings/triax.png" alt="Tecnifibre Triax" width="180"> <img src="../assets/strings/sync.jpg" alt="ReString Sync" width="180">
 
@@ -42,6 +50,8 @@ Main: Tecnifibre Triax · Cross: ReString Sync (ข้อเสนอ)
 
 ### C05 | Solinco Hyper-G × Yonex PolyTour Pro
 
+**ตัวอย่างเริ่มต้น: Main 48 / Cross 48 lbs** (ปรับตามกรอบไม้)
+
 <img src="../assets/strings/hyper_g.jpg" alt="Solinco Hyper-G" width="180"> <img src="../assets/strings/polytour_pro_yellow.jpg" alt="Yonex PolyTour Pro" width="180">
 
 Main: Solinco Hyper-G · Cross: Yonex PolyTour Pro (ข้อเสนอ)  
@@ -50,6 +60,8 @@ Main: Solinco Hyper-G · Cross: Yonex PolyTour Pro (ข้อเสนอ)
 
 
 ### C06 | Yonex PolyTour Spin × Yonex PolyTour Pro
+
+**ตัวอย่างเริ่มต้น: Main 48 / Cross 48 lbs** (ปรับตามกรอบไม้)
 
 <img src="../assets/strings/polytour_spin_blue.jpg" alt="Yonex PolyTour Spin" width="180"> <img src="../assets/strings/polytour_pro_yellow.jpg" alt="Yonex PolyTour Pro" width="180">
 
@@ -60,6 +72,8 @@ Main: Yonex PolyTour Spin · Cross: Yonex PolyTour Pro (ข้อเสนอ)
 
 ### C07 | Tecnifibre X-One Biphase × ReString Sync
 
+**ตัวอย่างเริ่มต้น: Main 52 / Cross 50 lbs** (ปรับตามกรอบไม้)
+
 <img src="../assets/strings/x_one_biphase.jpg" alt="Tecnifibre X-One Biphase" width="180"> <img src="../assets/strings/sync.jpg" alt="ReString Sync" width="180">
 
 Main: Tecnifibre X-One Biphase · Cross: ReString Sync (ข้อเสนอ)  
@@ -68,6 +82,8 @@ Main: Tecnifibre X-One Biphase · Cross: ReString Sync (ข้อเสนอ)
 
 
 ### C08 | Tecnifibre X-One Biphase × Luxilon 4G Rough
+
+**ตัวอย่างเริ่มต้น: Main 50 / Cross 48 lbs** (ปรับตามกรอบไม้)
 
 <img src="../assets/strings/x_one_biphase.jpg" alt="Tecnifibre X-One Biphase" width="180"> <img src="../assets/strings/4g_rough.jpg" alt="Luxilon 4G Rough" width="180">
 
@@ -78,6 +94,8 @@ Main: Tecnifibre X-One Biphase · Cross: Luxilon 4G Rough (ข้อเสนอ
 
 ### C09 | Toroline O-Toro Tour × ReString Sync
 
+**ตัวอย่างเริ่มต้น: Main 47 / Cross 47 lbs** (ปรับตามกรอบไม้)
+
 <img src="../assets/strings/o_toro_tour.jpg" alt="Toroline O-Toro Tour" width="180"> <img src="../assets/strings/sync.jpg" alt="ReString Sync" width="180">
 
 Main: Toroline O-Toro Tour · Cross: ReString Sync (ข้อเสนอ)  
@@ -86,6 +104,8 @@ Main: Toroline O-Toro Tour · Cross: ReString Sync (ข้อเสนอ)
 
 
 ### C10 | Solinco Tour Bite × ReString Sync
+
+**ตัวอย่างเริ่มต้น: Main 47 / Cross 47 lbs** (ปรับตามกรอบไม้)
 
 <img src="../assets/strings/tour_bite.jpg" alt="Solinco Tour Bite" width="180"> <img src="../assets/strings/sync.jpg" alt="ReString Sync" width="180">
 
@@ -97,6 +117,8 @@ Main: Solinco Tour Bite · Cross: ReString Sync (ข้อเสนอ)
 
 ### R01 | Wilson Blade 98 16×19 V10 (2026)
 
+**ตัวอย่างเริ่มต้น: Main 52 / Cross 50 lbs** (ปรับตามกรอบไม้)
+
 <img src="../assets/racquets/blade_98.webp" alt="Wilson Blade 98 16×19 V10 (2026)" width="190"> <img src="../assets/strings/nxt_black.jpg" alt="Wilson NXT Black" width="135"> <img src="../assets/strings/alu_power_lime.jpg" alt="Luxilon ALU Power Lime" width="135">
 
 เฟรม: Championship Green · เอ็น: ดำ × เขียวไลม์  
@@ -105,6 +127,8 @@ Main: Wilson NXT Black · Cross: Luxilon ALU Power Lime
 
 
 ### R02 | Wilson Defyer 98 Pro V1 (2026)
+
+**ตัวอย่างเริ่มต้น: Main 49 / Cross 49 lbs** (ปรับตามกรอบไม้)
 
 <img src="../assets/racquets/defyer_98_pro.jpg" alt="Wilson Defyer 98 Pro V1 (2026)" width="190"> <img src="../assets/strings/rpm_rough_red.png" alt="Babolat RPM Rough Fluorescent Red" width="135"> <img src="../assets/strings/hawk_touch_red.jpg" alt="HEAD Hawk Touch Red" width="135">
 
@@ -115,6 +139,8 @@ Main: Babolat RPM Rough Fluorescent Red · Cross: HEAD Hawk Touch Red
 
 ### R03 | HEAD Speed MP (2026)
 
+**ตัวอย่างเริ่มต้น: Main 50 / Cross 48 lbs** (ปรับตามกรอบไม้)
+
 <img src="../assets/racquets/speed_mp.png" alt="HEAD Speed MP (2026)" width="190"> <img src="../assets/strings/triax.png" alt="Tecnifibre Triax" width="135"> <img src="../assets/strings/sync.jpg" alt="ReString Sync" width="135">
 
 เฟรม: Black / White · เอ็น: ธรรมชาติ × เงิน  
@@ -123,6 +149,8 @@ C04
 
 
 ### R04 | HEAD Extreme MP (2026)
+
+**ตัวอย่างเริ่มต้น: Main 48 / Cross 48 lbs** (ปรับตามกรอบไม้)
 
 <img src="../assets/racquets/extreme_mp.jpg" alt="HEAD Extreme MP (2026)" width="190"> <img src="../assets/strings/hyper_g.jpg" alt="Solinco Hyper-G" width="135"> <img src="../assets/strings/polytour_pro_yellow.jpg" alt="Yonex PolyTour Pro Yellow" width="135">
 
@@ -133,6 +161,8 @@ C05
 
 ### R05 | Babolat Pure Aero 100 Gen 9 (2026)
 
+**ตัวอย่างเริ่มต้น: Main 48 / Cross 48 lbs** (ปรับตามกรอบไม้)
+
 <img src="../assets/racquets/pure_aero_100.png" alt="Babolat Pure Aero 100 Gen 9 (2026)" width="190"> <img src="../assets/strings/polytour_spin_black.jpg" alt="Yonex PolyTour Spin Black" width="135"> <img src="../assets/strings/polytour_pro_yellow.jpg" alt="Yonex PolyTour Pro Yellow" width="135">
 
 เฟรม: Metallic Grey / Fluorescent Yellow · เอ็น: ดำ × เหลือง  
@@ -141,6 +171,8 @@ C06 (ตัวเลือกสีดำสำหรับไม้; ตรว�
 
 
 ### R06 | Babolat Pure Aero 98 Gen 9 (2026)
+
+**ตัวอย่างเริ่มต้น: Main 47 / Cross 47 lbs** (ปรับตามกรอบไม้)
 
 <img src="../assets/racquets/pure_aero_98.png" alt="Babolat Pure Aero 98 Gen 9 (2026)" width="190"> <img src="../assets/strings/tour_bite.jpg" alt="Solinco Tour Bite Silver" width="135"> <img src="../assets/strings/sync.jpg" alt="ReString Sync" width="135">
 
@@ -151,6 +183,8 @@ C10
 
 ### R07 | Yonex VCORE 98 Gen 8 (2026)
 
+**ตัวอย่างเริ่มต้น: Main 48 / Cross 48 lbs** (ปรับตามกรอบไม้)
+
 <img src="../assets/racquets/vcore_98.png" alt="Yonex VCORE 98 Gen 8 (2026)" width="190"> <img src="../assets/strings/focus_hex_red.jpg" alt="MSV Focus Hex Red" width="135"> <img src="../assets/strings/bussard.jpg" alt="MSV Bussard" width="135">
 
 เฟรม: Ruby Red · เอ็น: แดง × เงิน  
@@ -159,6 +193,8 @@ C03
 
 
 ### R08 | Yonex EZONE 100 Gen 8 — Espresso Brown (2026 colorway)
+
+**ตัวอย่างเริ่มต้น: Main 50 / Cross 48 lbs** (ปรับตามกรอบไม้)
 
 <img src="../assets/racquets/ezone_100.jpg" alt="Yonex EZONE 100 Gen 8 — Espresso Brown (2026 colorway)" width="190"> <img src="../assets/strings/x_one_biphase.jpg" alt="Tecnifibre X-One Biphase Natural" width="135"> <img src="../assets/strings/4g_rough.jpg" alt="Luxilon 4G Rough Gold" width="135">
 

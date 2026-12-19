@@ -14,3 +14,6 @@ References checked for the Dec 2026 production brief; see individual product pho
 - Babolat Gen9: [Pure Aero](https://babolat.mx/products/pure-aero-sin-encordar), [Pure Aero 98](https://babolat.mx/products/pure-aero-98-gen-9-sin-encordar).
 
 **Editorial distinction:** Selecting two different strings is Hybrid, including two different poly strings. A shaped main and slick round cross is a reasonable starting concept, not a guarantee of snapback or spin. String-bed response depends on gauge, material, tension, wear, frame and individual stroke. No universal tension prescription, no claims of injury prevention.
+
+## String tension sources
+See [tension guide](tension_guide.md) for Wilson and Tennis Warehouse principles, Sync-specific manufacturer recommendations, exact Wilson stringing sheets, and HEAD/Babolat/Yonex frame-range references. All numerical pairings are editorial starting examples, not tested outcomes.

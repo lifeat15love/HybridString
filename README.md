@@ -14,6 +14,8 @@ Production pack · 19 Dec 2026 · Thai-language video · 7:35 target duration
 8. [แหล่งภาพและเครดิต](assets/image_sources.csv) — 27 รูปสินค้าจริง
 9. [Caption และลิงก์พร้อมโพสต์](production/caption_TH.md)
 
+10. [Tension Guide](data/tension_guide.md) — หลักความตึงและตัวอย่าง Main/Cross (lbs) ทั้ง 10 คู่และ 8 ไม้ พร้อมแหล่งอ้างอิงช่วงเฟรม
+
 ## ขอบเขต
 - 10 คู่จากลิงก์ Shopee ที่ระบุชื่อคู่ได้; ไม่รับรองสต็อก สีหรือขนาดที่ร้านมีในขณะนี้; ไม่ระบุราคา.
 - Blade และ Defyer เป็นคู่แนะนำเพิ่มเติมต่างหาก ไม่อ้างว่าพบใน 10 ลิงก์ Shopee.
